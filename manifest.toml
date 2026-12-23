@@ -6,7 +6,7 @@ description.en = "Next-generation forum made simple"
 description.fr = "Forum de nouvelle génération, simplement"
 description.de = "Forum der nächsten Generation leicht gemacht"
 
-version = "2.0.2~ynh1"
+version = "2.1.0~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -83,15 +83,15 @@ ram.runtime = "50M"
         # The main source is only used to auto-update the package
         [resources.sources.main]
         prefetch = false
-        url = "https://github.com/flarum/framework/archive/refs/tags/v2.0.2.tar.gz"
-        sha256 = "254b94d8165b5a91cb364fd61e5d0c40e74bbe2d3a8ab0dc93c0aca001fa6d82"
+        url = "https://github.com/flarum/framework/archive/refs/tags/v2.1.0.tar.gz"
+        sha256 = "e6c6de2a43a81e3fb672e485472d7b651105ed51fec56ba38c414b89216fd4f0"
         autoupdate.upstream = "https://github.com/flarum/framework"
         autoupdate.strategy = "latest_github_tag"
 
         # The flarum source is the one actually being installed
         [resources.sources.flarum]
-        url = "https://github.com/flarum/flarum/archive/refs/tags/v2.0.0.tar.gz"
-        sha256 = "ff03b1a8861df6f8f4047944225e587096c02384d7909922e31a6fa23e689ed6"
+        url = "https://github.com/flarum/flarum/archive/refs/tags/v2.1.0.tar.gz"
+        sha256 = "0592b5b80a952042832b37dfb094c34ed08ce2ba9670c88edb38ee40ebe9e9fc"
         autoupdate.upstream = "https://github.com/flarum/flarum"
         autoupdate.strategy = "latest_github_tag"
 
